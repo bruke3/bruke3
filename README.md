@@ -78,8 +78,10 @@ I believe the best way to learn software development is to build real things, ma
 
 ## 📫 Connect With Me
 
+* 💼 LinkedIn — https://www.linkedin.com/in/bruke-shiferaw-017199301/
+* 💻 GitHub — [github.com/bruke3](https://github.com/bruke3)
+
 I'm always interested in connecting with other developers, learning from the community, and collaborating on interesting projects.
 
----
 
 ⭐ Thanks for visiting my profile!
