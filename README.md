@@ -3,7 +3,6 @@
 <table width="100%">
 <tr>
 <td width="64%" valign="middle">
-<p><sub>RECRUITER SIGNAL BRIEF · bruke3</sub></p>
 <h1>Bruke Shiferaw</h1>
 <h2>Frontend or full-stack engineer</h2>
 <p>Full-stack developer building with JavaScript &amp; Python.
