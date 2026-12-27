@@ -11,7 +11,7 @@ I enjoy learning by building, solving problems, and turning ideas into working s
 
 ### 🛠️ Technologies
 
-- **Languages:** JavaScript, Python, TypeScript
+- **Languages:** JavaScript, Python
 - **Frontend:** HTML, CSS
 - **Currently growing:** Full-stack development and software engineering
 
