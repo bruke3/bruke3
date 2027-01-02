@@ -16,12 +16,12 @@ I enjoy learning by building, solving problems, and turning ideas into working s
 
 ### 🚀 Featured Projects
 
-| Project | Description |
+| **Project** | **Description** |
 |---|---|
 | [Yilugnita](https://github.com/bruke3/yilugnita) | An Ethiopian-inspired interactive game celebrating local culture and entertainment. |
 | [Ethio-Quiz](https://github.com/bruke3/ethio-quiz) | An interactive quiz application exploring Ethiopian knowledge, culture, and trivia. |
-| [StudyHub V2](https://github.com/bruke3/studyhub-v2) | A platform for students to discover, organize, and manage study groups. |
-| [Detective Mystery Game](https://github.com/bruke3/Detective-Mystery-Game) | A fantasy-themed character generator built with JavaScript. |
+| [PriceWatch](https://github.com/bruke3/PriceWatch) | A Python CLI application that tracks product prices and sends email alerts when target prices are reached. |
+| [Unity University AI Chatbot](https://github.com/bruke3/unity-university-ai-chatbot) | An AI student assistant chatbot for university questions, built with Python, Flask, SQLite, and scikit-learn. |
 
 ### 📚 What I'm Focused On
 
